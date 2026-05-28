@@ -118,6 +118,6 @@ You can run it locally using the setup instructions above.
 
 ## 👨‍💻 Author
 
-Dwaraka – MERN Stack Developer
+Sukanya Dwaraka – MERN Stack Developer
 
 This project was developed as part of a Backend Developer Internship Assignment.
